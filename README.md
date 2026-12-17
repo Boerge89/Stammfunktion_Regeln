@@ -1,0 +1,1 @@
+# Stammfunktion_Regeln
